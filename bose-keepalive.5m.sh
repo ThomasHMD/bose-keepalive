@@ -5,7 +5,7 @@
 # <bitbar.desc>Coupe ou relance le signal inaudible qui empêche le Bose de se mettre en veille, et règle son niveau.</bitbar.desc>
 # <swiftbar.hideAbout>true</swiftbar.hideAbout>
 # <swiftbar.hideRunInTerminal>true</swiftbar.hideRunInTerminal>
-# <swiftbar.hideSwiftBar>true</swiftbar.hideSwiftBar>
+# <swiftbar.hideSwiftBar>false</swiftbar.hideSwiftBar>
 #
 # Rafraîchi toutes les 5 min (le .5m du nom) et après chaque clic. Toute la logique est dans
 # bose-keepalive.sh, ce plugin ne fait que l'afficher et l'appeler. Doc : README.fr.md (README.md en anglais).
